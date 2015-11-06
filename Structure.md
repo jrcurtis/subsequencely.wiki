@@ -1,0 +1,3 @@
+The software is divided into modes using the buttons on the top right, much like in the default firmware, but some concepts are handled differently. Instead of an 8x8 grid of clips organized into scenes, you simply have 8 monophonic tracks of 32 steps each. Each one is assigned to a row of the launchpad and they are numbered from top to bottom. In this document I will refer to them as tracks or sequences interchangeably.
+
+The different modes of the program are accessed through the session, notes, device, and user buttons, which access the session, notes, sequencer, and user modes, respectively. Each mode also has its own setup mode, used to configure various settings. You can access the settings mode by pressing the setup button on the top left while in any mode.
