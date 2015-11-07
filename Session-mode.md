@@ -24,6 +24,8 @@ The duplicate button is used for copy+paste. Hold duplicate and press a row. You
 
 Once you have a flashing row, press another row (left or right side) to copy the note data into that slot. Only the notes will be copied, not other properties of the sequence, like layout/transpose settings, midi channel, etc. When a track is selected it stays in the clipboard until the duplicate button is released, so one track can quickly be copied into multiple destinations.
 
+If you hold shift while pressing duplicate, you will initiate a swap operation rather than a copy/paste. Swaps are shown by blue flashing pads rather than the normal white. A swap copies the data from the source to the target and from the target to the source so that no data is lost.
+
 ##Supersequences
 
 Double is a very important button: it allows you to make sequences longer than the normal length. While double is held, pressing a row sets it to be linked to the sequence below (“doubling” its length (or tripling etc.)). The pads of the second sequence will turn the color of the first sequence to indicate that it has become a “sub” sequence. Subsequences are no longer in control of their playhead, so they can’t be used independently. Think of it as losing the linked sequence entirely, and creating one extra long supersequence that behaves mostly like a normal sequence.
