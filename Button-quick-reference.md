@@ -30,6 +30,7 @@
 * Delete+pad: Erase that beat from the sequence.
 * Quantise+pad: Set that beat to be skipped.
 * Duplicate+row+second row: Copy the first sequence’s notes to the second sequence.
+* Shift+duplicate+row+second row: Swap the data between the first and second slots.
 * Double+row: Sets the sequence to be linked to the sequence below, becoming an extra long sequence.
 * Transpose+row: Transpose all the notes in the sequence at once.
 
