@@ -1,0 +1,3 @@
+![Session mode setup](https://github.com/jrcurtis/subsequencely/raw/master/documentation/images/session_setup.png)
+
+In Session setup you can select which MIDI channel each sequence will send on using the 4-pad number widgets on the right. This number represents the underlying midi channel code, which is 1 less than the human-readable number that your computer/synth will refer to. In other words, if you’re trying to send on midi channel 1, enter 0 into this field.
