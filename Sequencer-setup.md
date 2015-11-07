@@ -6,8 +6,16 @@ There are two sliders: a green one on top for tempo and a blue one underneath fo
 
 The swing slider is really good, and can’t be accessed anywhere else in the program. It’s a bipolar slider, with the zero point on the fourth pad, which represents 50%, or straight timing. To the right you have the values 58%, 66%, 75%, and 83%, and to the left, 42%, 33%, and 25%. These values may not be exact, and behavior may become strange at the extreme values. Beware.
 
-There are also some checkboxes. On the left, below the sliders there are two checkboxes right next to each other for enabling visual tempo indicators. The left one makes the click button flash in time to the bpm, and the the right one turns the top row of buttons into a playhead indicator for the current master sequence (the earliest track currently playing). If there is no master sequence, the position indicator will not be active, but the blink indicator always flashes with the global tempo.
+##Blinky tempo indicator
 
-All the way on the right is a checkbox to enable MIDI clock. When this is on, a clock signal will be sent in time with the current BPM.
+There are also some checkboxes. On the left, right below the sliders there are two checkboxes for enabling visual tempo indicators. The bottom one makes the click button flash in time to the bpm, and the the top one turns the top row of buttons into a playhead indicator for the current master sequence (the topmost track currently playing). If there is no master sequence, the position indicator will not be active, but the blink indicator always flashes with the global tempo.
 
-And below all of these on the left, by itself, is a checkbox to switch between the USB MIDI port (red) and the DIN port (green).
+##MIDI/Clock
+
+All the way on the bottom left is a checkbox to switch between the USB MIDI port (red) and the DIN port (green). This is the port that all messages will be sent on. Notes, CC, and clock get sent using this port.
+
+Right of that is the send MIDI clock checkbox. When this is on, a clock signal will be sent in time with the current BPM.
+
+And to the right of that are two more checkboxes, which govern receiving MIDI clock. The bottom one enables external MIDI clock, and the top one selects between listening on USB (red) or DIN (green) ports. With external MIDI clock enabled, the sequencer will only step forward on receiving a clock signal, so even if you press play on a sequence, it will not actually step forward without a clock signal being received.
+
+Note that using swing with external clock enabled may be unreliable, as swing can cause notes to fall between the clock ticks, which means that the internal clock must be used to fill in the gaps. For the most accurate timing when using external clock leave swing at 50%, and every step will fall in line with the clock signal.
